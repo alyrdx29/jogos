@@ -1,0 +1,336 @@
+{"_e":"root:init","_t":1780517098460,"format":"v0-jsonl","version":"56.1.13"}
+{"_e":"env:mode","_t":1780517098462,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1780517098465,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1780517098674,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../../../app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1780517099108,"serverRoot":"../../..","projectRoot":"../../..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:server_log","_t":1780517099392,"level":"error","data":["An unknown error occurred while installing React Native DevTools. Details:\n\n/workspaces/codespaces-blank/node_modules/@react-native/debugger-shell/bin/react-native-devtools: error while loading shared libraries: libatk-1.0.so.0: cannot open shared object file: No such file or directory\n"]}
+{"_e":"metro:instantiate","_t":1780517101659,"atlas":false,"workers":1,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1780517104403,"id":"1","platform":"web","environment":null,"entry":"App.js"}
+{"_e":"metro:bundling:progress","_t":1780517104404,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780517104414,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780517104627,"id":"1","progress":0.010000000000000002,"total":1,"current":1}
+{"_e":"metro:bundling:progress","_t":1780517104783,"id":"1","progress":0.1111111111111111,"total":15,"current":5}
+{"_e":"metro:bundling:progress","_t":1780517104903,"id":"1","progress":0.1111111111111111,"total":31,"current":8}
+{"_e":"metro:bundling:progress","_t":1780517105037,"id":"1","progress":0.1111111111111111,"total":35,"current":11}
+{"_e":"metro:bundling:progress","_t":1780517105149,"id":"1","progress":0.16383219954648526,"total":42,"current":17}
+{"_e":"metro:bundling:progress","_t":1780517105249,"id":"1","progress":0.24159724217178974,"total":59,"current":29}
+{"_e":"metro:bundling:progress","_t":1780517105354,"id":"1","progress":0.265869140625,"total":64,"current":33}
+{"_e":"metro:bundling:progress","_t":1780517105545,"id":"1","progress":0.3929605702829138,"total":67,"current":42}
+{"_e":"metro:bundling:progress","_t":1780517105651,"id":"1","progress":0.3929605702829138,"total":94,"current":55}
+{"_e":"metro:bundling:progress","_t":1780517105753,"id":"1","progress":0.3929605702829138,"total":100,"current":62}
+{"_e":"metro:bundling:progress","_t":1780517105866,"id":"1","progress":0.4401812130177514,"total":104,"current":69}
+{"_e":"metro:bundling:progress","_t":1780517105970,"id":"1","progress":0.5625,"total":108,"current":81}
+{"_e":"metro:bundling:progress","_t":1780517106074,"id":"1","progress":0.6609822195782933,"total":123,"current":100}
+{"_e":"metro:bundling:progress","_t":1780517106180,"id":"1","progress":0.8276895245632879,"total":133,"current":121}
+{"_e":"metro:bundling:progress","_t":1780517106280,"id":"1","progress":0.8559396547734741,"total":147,"current":136}
+{"_e":"metro:bundling:done","_t":1780517106457,"id":"1","total":147,"ms":2053.322018}
+{"_e":"metro:bundling:started","_t":1780517116145,"id":"3","platform":"web","environment":null,"entry":"App.js"}
+{"_e":"metro:bundling:progress","_t":1780517116145,"id":"3","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1780517116153,"id":"3","total":1,"ms":7.846633}
+{"_e":"metro:bundling:started","_t":1780517135474,"id":"5","platform":"web","environment":null,"entry":"App.js"}
+{"_e":"metro:bundling:progress","_t":1780517135475,"id":"5","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1780517135482,"id":"5","total":1,"ms":7.707357}
+{"_e":"metro:bundling:started","_t":1780517141818,"id":"7","platform":"web","environment":null,"entry":"App.js"}
+{"_e":"metro:bundling:progress","_t":1780517141818,"id":"7","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1780517141826,"id":"7","total":1,"ms":7.672105}
+{"_e":"metro:bundling:started","_t":1780517152587,"id":"9","platform":"web","environment":null,"entry":"App.js"}
+{"_e":"metro:bundling:progress","_t":1780517152587,"id":"9","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1780517152594,"id":"9","total":1,"ms":6.585197}
+{"_e":"metro:bundling:started","_t":1780517182727,"id":"b","platform":"web","environment":null,"entry":"App.js"}
+{"_e":"root:init","_t":1780517589801,"format":"v0-jsonl","version":"56.1.13"}
+{"_e":"env:mode","_t":1780517589801,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1780517589809,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1780517590026,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../../../app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1780517590706,"serverRoot":"../../..","projectRoot":"../../..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:server_log","_t":1780517590926,"level":"error","data":["An unknown error occurred while installing React Native DevTools. Details:\n\n/workspaces/codespaces-blank/node_modules/@react-native/debugger-shell/bin/react-native-devtools: error while loading shared libraries: libatk-1.0.so.0: cannot open shared object file: No such file or directory\n"]}
+{"_e":"metro:instantiate","_t":1780517593750,"atlas":false,"workers":1,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1780517596208,"id":"1","platform":"web","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1780517596208,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780517596213,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780517596370,"id":"1","progress":0.010000000000000002,"total":1,"current":1}
+{"_e":"metro:bundling:progress","_t":1780517596471,"id":"1","progress":0.04000000000000001,"total":4,"current":2}
+{"_e":"metro:bundling:progress","_t":1780517596595,"id":"1","progress":0.07111111111111111,"total":30,"current":8}
+{"_e":"metro:bundling:progress","_t":1780517596725,"id":"1","progress":0.09262759924385634,"total":46,"current":14}
+{"_e":"metro:bundling:progress","_t":1780517596921,"id":"1","progress":0.09262759924385634,"total":71,"current":19}
+{"_e":"metro:bundling:progress","_t":1780517597025,"id":"1","progress":0.09812744955726521,"total":83,"current":26}
+{"_e":"metro:bundling:progress","_t":1780517597130,"id":"1","progress":0.1650390625,"total":96,"current":39}
+{"_e":"metro:bundling:progress","_t":1780517597240,"id":"1","progress":0.18489999999999998,"total":100,"current":43}
+{"_e":"metro:bundling:progress","_t":1780517597344,"id":"1","progress":0.267851646660511,"total":114,"current":59}
+{"_e":"metro:bundling:progress","_t":1780517597558,"id":"1","progress":0.4078807993785749,"total":119,"current":76}
+{"_e":"metro:bundling:progress","_t":1780517597658,"id":"1","progress":0.4125952368266823,"total":137,"current":88}
+{"_e":"metro:bundling:progress","_t":1780517597758,"id":"1","progress":0.4125952368266823,"total":152,"current":97}
+{"_e":"metro:bundling:progress","_t":1780517597858,"id":"1","progress":0.4528697440765792,"total":159,"current":107}
+{"_e":"metro:bundling:progress","_t":1780517597970,"id":"1","progress":0.5470746822590246,"total":169,"current":125}
+{"_e":"metro:bundling:progress","_t":1780517598070,"id":"1","progress":0.5857807184544802,"total":179,"current":137}
+{"_e":"metro:bundling:progress","_t":1780517598179,"id":"1","progress":0.701972242512783,"total":185,"current":155}
+{"_e":"metro:bundling:progress","_t":1780517598280,"id":"1","progress":0.7297795510214389,"total":199,"current":170}
+{"_e":"metro:bundling:progress","_t":1780517598381,"id":"1","progress":0.841761711754171,"total":206,"current":189}
+{"_e":"metro:bundling:progress","_t":1780517598484,"id":"1","progress":0.841761711754171,"total":228,"current":209}
+{"_e":"metro:bundling:progress","_t":1780517598584,"id":"1","progress":0.87890625,"total":240,"current":225}
+{"_e":"metro:bundling:progress","_t":1780517598711,"id":"1","progress":0.8867361111111111,"total":240,"current":226}
+{"_e":"metro:bundling:progress","_t":1780517600370,"id":"1","progress":0.9592711138207252,"total":243,"current":238}
+{"_e":"metro:bundling:progress","_t":1780517600475,"id":"1","progress":0.9599239456473636,"total":247,"current":242}
+{"_e":"metro:bundling:progress","_t":1780517600586,"id":"1","progress":0.9842522145323315,"total":253,"current":251}
+{"_e":"metro:bundling:done","_t":1780517600751,"id":"1","total":253,"ms":4543.185953}
+{"_e":"metro:client_log","_t":1780517602286,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1780517602287,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:client_log","_t":1780517602287,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1780517602287,"level":"warn","data":["Image: style.resizeMode is deprecated. Please use props.resizeMode."]}
+{"_e":"metro:bundling:failed","_t":1780517821905,"id":null,"message":"Error: /workspaces/codespaces-blank/App.js: Unterminated string constant. (59:14)\n\n  57 |       plataforma: 'PC', \n  58 |       descricao: 'Confronte tático em equipes de 5 contra 5 combinando tiro e habilidades.', \n> 59 |       imagem: '\n     |               ^","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1780517831534,"id":null,"message":"Error: /workspaces/codespaces-blank/App.js: Unterminated string constant. (59:14)\n\n  57 |       plataforma: 'PC', \n  58 |       descricao: 'Confronte tático em equipes de 5 contra 5 combinando tiro e habilidades.', \n> 59 |       imagem: '\n     |               ^","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1780517904116,"id":null,"message":"Error: /workspaces/codespaces-blank/App.js: Unterminated string constant. (59:14)\n\n  57 |       plataforma: 'PC', \n  58 |       descricao: 'Confronte tático em equipes de 5 contra 5 combinando tiro e habilidades.', \n> 59 |       imagem: '\n     |               ^","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1780517933267,"id":null,"message":"Error: /workspaces/codespaces-blank/App.js: Unterminated string constant. (59:14)\n\n  57 |       plataforma: 'PC', \n  58 |       descricao: 'Confronte tático em equipes de 5 contra 5 combinando tiro e habilidades.', \n> 59 |       imagem: '\n     |               ^","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1780517939137,"id":null,"message":"Error: /workspaces/codespaces-blank/App.js: Unterminated string constant. (59:14)\n\n  57 |       plataforma: 'PC', \n  58 |       descricao: 'Confronte tático em equipes de 5 contra 5 combinando tiro e habilidades.', \n> 59 |       imagem: '\n     |               ^","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1780517940472,"id":null,"message":"Error: /workspaces/codespaces-blank/App.js: Unterminated string constant. (58:14)\n\n  56 |       plataforma: 'PC', \n  57 |       descricao: 'Confronte tático em equipes de 5 contra 5 combinando tiro e habilidades.', \n> 58 |       imagem: '\n     |               ^","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1780517943196,"id":null,"message":"Error: /workspaces/codespaces-blank/App.js: Unterminated string constant. (59:14)\n\n  57 |       plataforma: 'PC', \n  58 |       descricao: 'Confronte tático em equipes de 5 contra 5 combinando tiro e habilidades.', \n> 59 |       imagem: '\n     |               ^","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1780518330375,"id":null,"message":"Error: /workspaces/codespaces-blank/App.js: Unterminated string constant. (59:14)\n\n  57 |       plataforma: 'PC', \n  58 |       descricao: 'Confronte tático em equipes de 5 contra 5 combinando tiro e habilidades.', \n> 59 |       imagem: '\n     |               ^","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1780518351303,"id":null,"message":"Error: /workspaces/codespaces-blank/App.js: Unterminated string constant. (59:14)\n\n  57 |       plataforma: 'PC', \n  58 |       descricao: 'Confronte tático em equipes de 5 contra 5 combinando tiro e habilidades.', \n> 59 |       imagem: '\n     |               ^","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1780518381282,"id":null,"message":"Error: /workspaces/codespaces-blank/App.js: Unterminated string constant. (59:14)\n\n  57 |       plataforma: 'PC', \n  58 |       descricao: 'Confronte tático em equipes de 5 contra 5 combinando tiro e habilidades.', \n> 59 |       imagem: '\n     |               ^","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1780518406824,"id":null,"message":"Error: /workspaces/codespaces-blank/App.js: Unterminated string constant. (59:14)\n\n  57 |       plataforma: 'PC', \n  58 |       descricao: 'Confronte tático em equipes de 5 contra 5 combinando tiro e habilidades.', \n> 59 |       imagem: '\n     |               ^","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1780518435821,"id":null,"message":"Error: /workspaces/codespaces-blank/App.js: Unterminated string constant. (59:14)\n\n  57 |       plataforma: 'PC', \n  58 |       descricao: 'Confronte tático em equipes de 5 contra 5 combinando tiro e habilidades.', \n> 59 |       imagem: '\n     |               ^","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1780518533848,"id":null,"message":"Error: /workspaces/codespaces-blank/App.js: Unterminated string constant. (59:14)\n\n  57 |       plataforma: 'PC', \n  58 |       descricao: 'Confronte tático em equipes de 5 contra 5 combinando tiro e habilidades.', \n> 59 |       imagem: 'https://www.riotgames.com/darkroom/1440/8d5c497da1c2eeec8cffa99b01abc64b:5329ca773963a5b739e98e715957ab39/ps-f2p-val-console-launch-16x9.jpg\n     |               ^","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1780518539367,"id":null,"message":"Error: /workspaces/codespaces-blank/App.js: Unterminated string constant. (59:14)\n\n  57 |       plataforma: 'PC', \n  58 |       descricao: 'Confronte tático em equipes de 5 contra 5 combinando tiro e habilidades.', \n> 59 |       imagem: 'https://www.riotgames.com/darkroom/1440/8d5c497da1c2eeec8cffa99b01abc64b:5329ca773963a5b739e98e715957ab39/ps-f2p-val-console-launch-16x9.jpg\"\n     |               ^","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1780518540546,"id":null,"message":"Error: /workspaces/codespaces-blank/App.js: Unterminated string constant. (59:14)\n\n  57 |       plataforma: 'PC', \n  58 |       descricao: 'Confronte tático em equipes de 5 contra 5 combinando tiro e habilidades.', \n> 59 |       imagem: 'https://www.riotgames.com/darkroom/1440/8d5c497da1c2eeec8cffa99b01abc64b:5329ca773963a5b739e98e715957ab39/ps-f2p-val-console-launch-16x9.jpg\n     |               ^","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1780518541982,"id":null,"message":"Error: /workspaces/codespaces-blank/App.js: Unexpected token, expected \",\" (59:156)\n\n  57 |       plataforma: 'PC', \n  58 |       descricao: 'Confronte tático em equipes de 5 contra 5 combinando tiro e habilidades.', \n> 59 |       imagem: 'https://www.riotgames.com/darkroom/1440/8d5c497da1c2eeec8cffa99b01abc64b:5329ca773963a5b739e98e715957ab39/ps-f2p-val-console-launch-16x9.jpg'\n     |                                                                                                                                                             ^","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:started","_t":1780518555716,"id":"3","platform":"web","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1780518555716,"id":"3","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780518555717,"id":"3","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:failed","_t":1780518555721,"id":"3","message":"Error: /workspaces/codespaces-blank/App.js: Unexpected token, expected \",\" (59:156)\n\n  57 |       plataforma: 'PC', \n  58 |       descricao: 'Confronte tático em equipes de 5 contra 5 combinando tiro e habilidades.', \n> 59 |       imagem: 'https://www.riotgames.com/darkroom/1440/8d5c497da1c2eeec8cffa99b01abc64b:5329ca773963a5b739e98e715957ab39/ps-f2p-val-console-launch-16x9.jpg'\n     |                                                                                                                                                             ^","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:started","_t":1780519041487,"id":"5","platform":"web","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1780519041487,"id":"5","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780519041488,"id":"5","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:failed","_t":1780519041493,"id":"5","message":"Error: /workspaces/codespaces-blank/App.js: Unexpected token, expected \",\" (60:6)\n\n  58 |       descricao: 'Confronte tático em equipes de 5 contra 5 combinando tiro e habilidades.', \n  59 |       imagem: 'https://www.riotgames.com/darkroom/1440/8d5c497da1c2eeec8cffa99b01abc64b:5329ca773963a5b739e98e715957ab39/ps-f2p-val-console-launch-16x9.jpg'\n> 60 |       data: '02/06/2020' \n     |       ^\n  61 |     },\n  62 |     { \n  63 |       id: '7', ","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:started","_t":1780519057627,"id":"7","platform":"web","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1780519057628,"id":"7","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780519057628,"id":"7","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:failed","_t":1780519057634,"id":"7","message":"Error: /workspaces/codespaces-blank/App.js: Unexpected token, expected \",\" (60:6)\n\n  58 |       descricao: 'Confronte tático em equipes de 5 contra 5 combinando tiro e habilidades.', \n  59 |       imagem: 'https://www.riotgames.com/darkroom/1440/8d5c497da1c2eeec8cffa99b01abc64b:5329ca773963a5b739e98e715957ab39/ps-f2p-val-console-launch-16x9.jpg'\n> 60 |       data: '02/06/2020' \n     |       ^\n  61 |     },\n  62 |     { \n  63 |       id: '7', ","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:started","_t":1780519323563,"id":"9","platform":"web","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1780519323563,"id":"9","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780519323563,"id":"9","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:failed","_t":1780519323572,"id":"9","message":"Error: /workspaces/codespaces-blank/App.js: Unexpected token (81:14)\n\n  79 |     },\n  80 |     { \n> 81 |       id: '9',\n     |               ^","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"root:init","_t":1780519928382,"format":"v0-jsonl","version":"56.1.13"}
+{"_e":"env:mode","_t":1780519928383,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1780519928387,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1780519928630,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../../../app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1780519929229,"serverRoot":"../../..","projectRoot":"../../..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:server_log","_t":1780519929527,"level":"error","data":["An unknown error occurred while installing React Native DevTools. Details:\n\n/workspaces/codespaces-blank/node_modules/@react-native/debugger-shell/bin/react-native-devtools: error while loading shared libraries: libatk-1.0.so.0: cannot open shared object file: No such file or directory\n"]}
+{"_e":"metro:instantiate","_t":1780519932152,"atlas":false,"workers":1,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1780519942667,"id":"1","platform":"web","environment":null,"entry":"node_modules/expo/AppEntry.js"}
+{"_e":"metro:bundling:progress","_t":1780519942668,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780519942675,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780519942828,"id":"1","progress":0.010000000000000002,"total":1,"current":1}
+{"_e":"metro:bundling:progress","_t":1780519942956,"id":"1","progress":0.04000000000000001,"total":3,"current":2}
+{"_e":"metro:bundling:progress","_t":1780519943059,"id":"1","progress":0.34602076124567477,"total":17,"current":10}
+{"_e":"metro:bundling:progress","_t":1780519943293,"id":"1","progress":0.36,"total":25,"current":15}
+{"_e":"metro:bundling:progress","_t":1780519943400,"id":"1","progress":0.5504682622268471,"total":31,"current":23}
+{"_e":"metro:bundling:progress","_t":1780519943505,"id":"1","progress":0.5504682622268471,"total":53,"current":37}
+{"_e":"metro:bundling:progress","_t":1780519943605,"id":"1","progress":0.5504682622268471,"total":61,"current":41}
+{"_e":"metro:bundling:progress","_t":1780519943732,"id":"1","progress":0.5679479101029196,"total":69,"current":52}
+{"_e":"metro:bundling:progress","_t":1780519943905,"id":"1","progress":0.6359557763178978,"total":79,"current":63}
+{"_e":"metro:bundling:progress","_t":1780519945522,"id":"1","progress":0.6359557763178978,"total":87,"current":64}
+{"_e":"metro:bundling:progress","_t":1780519945668,"id":"1","progress":0.6359557763178978,"total":93,"current":68}
+{"_e":"metro:bundling:progress","_t":1780519945771,"id":"1","progress":0.6400000000000001,"total":105,"current":84}
+{"_e":"metro:bundling:progress","_t":1780519945874,"id":"1","progress":0.765625,"total":112,"current":98}
+{"_e":"metro:bundling:progress","_t":1780519945979,"id":"1","progress":0.8508472057074911,"total":116,"current":107}
+{"_e":"metro:bundling:progress","_t":1780519946081,"id":"1","progress":0.9403122130394859,"total":132,"current":128}
+{"_e":"metro:bundling:failed","_t":1780519946102,"id":"1","message":"Error: /workspaces/codespaces-blank/App.js: Unexpected token (81:14)\n\n  79 |     },\n  80 |     { \n> 81 |       id: '9',\n     |               ^","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"root:init","_t":1780520210259,"format":"v0-jsonl","version":"56.1.13"}
+{"_e":"env:mode","_t":1780520210260,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1780520210263,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1780520210581,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../../../app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1780520211025,"serverRoot":"../../..","projectRoot":"../../..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:server_log","_t":1780520211217,"level":"error","data":["An unknown error occurred while installing React Native DevTools. Details:\n\n/workspaces/codespaces-blank/node_modules/@react-native/debugger-shell/bin/react-native-devtools: error while loading shared libraries: libatk-1.0.so.0: cannot open shared object file: No such file or directory\n"]}
+{"_e":"metro:instantiate","_t":1780520213551,"atlas":false,"workers":1,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1780520216622,"id":"1","platform":"web","environment":null,"entry":"node_modules/expo/AppEntry.js"}
+{"_e":"metro:bundling:progress","_t":1780520216623,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780520216631,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780520216800,"id":"1","progress":0.010000000000000002,"total":1,"current":1}
+{"_e":"metro:bundling:progress","_t":1780520216933,"id":"1","progress":0.09,"total":6,"current":3}
+{"_e":"metro:bundling:progress","_t":1780520217039,"id":"1","progress":0.13573407202216065,"total":19,"current":7}
+{"_e":"metro:bundling:progress","_t":1780520217144,"id":"1","progress":0.13573407202216065,"total":32,"current":10}
+{"_e":"metro:bundling:progress","_t":1780520217243,"id":"1","progress":0.13573407202216065,"total":45,"current":14}
+{"_e":"metro:bundling:progress","_t":1780520217357,"id":"1","progress":0.1444,"total":50,"current":19}
+{"_e":"metro:bundling:progress","_t":1780520217495,"id":"1","progress":0.1695501730103806,"total":51,"current":21}
+{"_e":"metro:bundling:progress","_t":1780520217596,"id":"1","progress":0.177978515625,"total":64,"current":27}
+{"_e":"metro:bundling:progress","_t":1780520217700,"id":"1","progress":0.25,"total":72,"current":36}
+{"_e":"metro:bundling:progress","_t":1780520217804,"id":"1","progress":0.30391190006574625,"total":78,"current":43}
+{"_e":"metro:bundling:progress","_t":1780520217999,"id":"1","progress":0.40359861591695495,"total":85,"current":54}
+{"_e":"metro:bundling:progress","_t":1780520218115,"id":"1","progress":0.4231313036101424,"total":103,"current":67}
+{"_e":"metro:bundling:progress","_t":1780520218227,"id":"1","progress":0.47562425683709875,"total":116,"current":80}
+{"_e":"metro:bundling:progress","_t":1780520218327,"id":"1","progress":0.47562425683709875,"total":134,"current":91}
+{"_e":"metro:bundling:progress","_t":1780520218428,"id":"1","progress":0.5172171139050479,"total":146,"current":105}
+{"_e":"metro:bundling:progress","_t":1780520218532,"id":"1","progress":0.6378541507139317,"total":149,"current":119}
+{"_e":"metro:bundling:progress","_t":1780520218635,"id":"1","progress":0.7085803557122257,"total":158,"current":133}
+{"_e":"metro:bundling:progress","_t":1780520218757,"id":"1","progress":0.7960486213202339,"total":167,"current":149}
+{"_e":"metro:bundling:progress","_t":1780520218858,"id":"1","progress":0.7960486213202339,"total":193,"current":165}
+{"_e":"metro:bundling:progress","_t":1780520220515,"id":"1","progress":0.7960486213202339,"total":194,"current":167}
+{"_e":"metro:bundling:progress","_t":1780520220636,"id":"1","progress":0.7960486213202339,"total":196,"current":168}
+{"_e":"metro:bundling:progress","_t":1780520220738,"id":"1","progress":0.8281000000000001,"total":200,"current":182}
+{"_e":"metro:bundling:progress","_t":1780520220849,"id":"1","progress":0.9611687812379853,"total":204,"current":200}
+{"_e":"metro:bundling:progress","_t":1780520220950,"id":"1","progress":0.999,"total":208,"current":208}
+{"_e":"metro:bundling:done","_t":1780520221084,"id":"1","total":208,"ms":4461.305846}
+{"_e":"metro:client_log","_t":1780520222644,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1780520222645,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:client_log","_t":1780520222646,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1780520222646,"level":"warn","data":["Image: style.resizeMode is deprecated. Please use props.resizeMode."]}
+{"_e":"metro:bundling:failed","_t":1780520447863,"id":null,"message":"Error: /workspaces/codespaces-blank/App.js: Unexpected token, expected \",\" (98:4)\n\n   96 |       data: '26/10/2018' \n   97 |     }\n>  98 |     { \n      |     ^\n   99 |       id: '11', \n  100 |       nome: 'Among Us', \n  101 |       categoria: 'Casual', ","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1780520455173,"id":null,"message":"Error: /workspaces/codespaces-blank/App.js: Unexpected token, expected \",\" (98:4)\n\n   96 |       data: '26/10/2018' \n   97 |     }\n>  98 |     { \n      |     ^\n   99 |       id: '11', \n  100 |       nome: 'Among Us', \n  101 |       categoria: 'Casual', ","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1780520456387,"id":null,"message":"Error: /workspaces/codespaces-blank/App.js: Unexpected token, expected \",\" (98:4)\n\n   96 |       data: '26/10/2018' \n   97 |     }\n>  98 |     { \n      |     ^\n   99 |       id: '11', \n  100 |       nome: 'Among Us', \n  101 |       categoria: 'Casual', ","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:started","_t":1780520475761,"id":"3","platform":"web","environment":null,"entry":"node_modules/expo/AppEntry.js"}
+{"_e":"metro:bundling:progress","_t":1780520475761,"id":"3","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1780520475772,"id":"3","total":1,"ms":11.076895}
+{"_e":"metro:bundling:started","_t":1780520570877,"id":"5","platform":"web","environment":null,"entry":"node_modules/expo/AppEntry.js"}
+{"_e":"metro:bundling:progress","_t":1780520570878,"id":"5","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780520570878,"id":"5","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780520570989,"id":"5","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780520571120,"id":"5","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1780520571180,"id":"5","total":1,"ms":302.112483}
+{"_e":"metro:client_log","_t":1780520572719,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1780520572719,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:client_log","_t":1780520572719,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1780520572719,"level":"warn","data":["Image: style.resizeMode is deprecated. Please use props.resizeMode."]}
+{"_e":"metro:bundling:started","_t":1780520822104,"id":"7","platform":"web","environment":null,"entry":"node_modules/expo/AppEntry.js"}
+{"_e":"metro:bundling:progress","_t":1780520822105,"id":"7","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1780520822116,"id":"7","total":1,"ms":11.390328}
+{"_e":"metro:client_log","_t":1780520823839,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1780520823840,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:client_log","_t":1780520823840,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1780520823840,"level":"warn","data":["Image: style.resizeMode is deprecated. Please use props.resizeMode."]}
+{"_e":"root:init","_t":1781122008692,"format":"v0-jsonl","version":"56.1.14"}
+{"_e":"env:mode","_t":1781122008693,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1781122008696,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1781122009390,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../../../app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1781122009888,"serverRoot":"../../..","projectRoot":"../../..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:server_log","_t":1781122012232,"level":"error","data":["An unknown error occurred while installing React Native DevTools. Details:\n\n/workspaces/codespaces-blank/node_modules/@react-native/debugger-shell/bin/react-native-devtools: error while loading shared libraries: libatk-1.0.so.0: cannot open shared object file: No such file or directory\n"]}
+{"_e":"metro:instantiate","_t":1781122014438,"atlas":false,"workers":1,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1781122065473,"id":"1","platform":"web","environment":null,"entry":"node_modules/expo/AppEntry.js"}
+{"_e":"metro:bundling:progress","_t":1781122065473,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781122065483,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781122066117,"id":"1","progress":0.010000000000000002,"total":1,"current":1}
+{"_e":"metro:bundling:progress","_t":1781122066251,"id":"1","progress":0.09,"total":6,"current":3}
+{"_e":"metro:bundling:progress","_t":1781122066354,"id":"1","progress":0.1322314049586777,"total":22,"current":8}
+{"_e":"metro:bundling:progress","_t":1781122066474,"id":"1","progress":0.1322314049586777,"total":32,"current":11}
+{"_e":"metro:bundling:progress","_t":1781122066584,"id":"1","progress":0.1322314049586777,"total":42,"current":14}
+{"_e":"metro:bundling:progress","_t":1781122066777,"id":"1","progress":0.15668402777777776,"total":48,"current":19}
+{"_e":"metro:bundling:progress","_t":1781122066878,"id":"1","progress":0.21301775147928997,"total":52,"current":24}
+{"_e":"metro:bundling:progress","_t":1781122067011,"id":"1","progress":0.22675736961451246,"total":63,"current":30}
+{"_e":"metro:bundling:progress","_t":1781122067122,"id":"1","progress":0.28444444444444444,"total":75,"current":40}
+{"_e":"metro:bundling:progress","_t":1781122067226,"id":"1","progress":0.32011772853185594,"total":76,"current":43}
+{"_e":"metro:bundling:progress","_t":1781122067333,"id":"1","progress":0.3543083900226757,"total":84,"current":50}
+{"_e":"metro:bundling:progress","_t":1781122067571,"id":"1","progress":0.4143215748447615,"total":87,"current":56}
+{"_e":"metro:bundling:progress","_t":1781122067675,"id":"1","progress":0.4143215748447615,"total":101,"current":59}
+{"_e":"metro:bundling:progress","_t":1781122067781,"id":"1","progress":0.4143215748447615,"total":113,"current":72}
+{"_e":"metro:bundling:progress","_t":1781122067894,"id":"1","progress":0.4296306757997317,"total":119,"current":78}
+{"_e":"metro:bundling:progress","_t":1781122067996,"id":"1","progress":0.4592582473874735,"total":121,"current":82}
+{"_e":"metro:bundling:progress","_t":1781122068098,"id":"1","progress":0.4592582473874735,"total":136,"current":91}
+{"_e":"metro:bundling:progress","_t":1781122068209,"id":"1","progress":0.5221908466087698,"total":137,"current":99}
+{"_e":"metro:bundling:progress","_t":1781122068310,"id":"1","progress":0.5726807888970051,"total":148,"current":112}
+{"_e":"metro:bundling:progress","_t":1781122068411,"id":"1","progress":0.6400000000000001,"total":150,"current":120}
+{"_e":"metro:bundling:progress","_t":1781122068531,"id":"1","progress":0.6908416259065611,"total":154,"current":128}
+{"_e":"metro:bundling:progress","_t":1781122068633,"id":"1","progress":0.7841849325010888,"total":166,"current":147}
+{"_e":"metro:bundling:progress","_t":1781122068735,"id":"1","progress":0.8110529735645154,"total":171,"current":154}
+{"_e":"metro:bundling:progress","_t":1781122070414,"id":"1","progress":0.8110529735645154,"total":195,"current":168}
+{"_e":"metro:bundling:progress","_t":1781122070527,"id":"1","progress":0.8110529735645154,"total":200,"current":180}
+{"_e":"metro:bundling:progress","_t":1781122070627,"id":"1","progress":0.9520454331228203,"total":206,"current":201}
+{"_e":"metro:bundling:progress","_t":1781122070727,"id":"1","progress":0.9710858704873221,"total":206,"current":203}
+{"_e":"metro:bundling:done","_t":1781122070914,"id":"1","total":206,"ms":5440.428493}
+{"_e":"metro:client_log","_t":1781122073306,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1781122073307,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:client_log","_t":1781122073307,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1781122073307,"level":"warn","data":["Image: style.resizeMode is deprecated. Please use props.resizeMode."]}
+{"_e":"metro:bundling:started","_t":1781122826296,"id":"3","platform":"web","environment":null,"entry":"node_modules/expo/AppEntry.js"}
+{"_e":"metro:bundling:progress","_t":1781122826297,"id":"3","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1781122826311,"id":"3","total":1,"ms":14.383474}
+{"_e":"metro:client_log","_t":1781122828146,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1781122828147,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:client_log","_t":1781122828147,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1781122828147,"level":"warn","data":["Image: style.resizeMode is deprecated. Please use props.resizeMode."]}
+{"_e":"metro:bundling:started","_t":1781127015360,"id":"5","platform":"web","environment":null,"entry":"node_modules/expo/AppEntry.js"}
+{"_e":"metro:bundling:progress","_t":1781127015360,"id":"5","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1781127015377,"id":"5","total":1,"ms":17.405471}
+{"_e":"metro:client_log","_t":1781127018242,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1781127018242,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:client_log","_t":1781127018242,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1781127018242,"level":"warn","data":["Image: style.resizeMode is deprecated. Please use props.resizeMode."]}
+{"_e":"metro:bundling:started","_t":1781127393545,"id":"7","platform":"web","environment":null,"entry":"node_modules/expo/AppEntry.js"}
+{"_e":"metro:bundling:progress","_t":1781127393545,"id":"7","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1781127393562,"id":"7","total":1,"ms":16.851737}
+{"_e":"metro:client_log","_t":1781127398539,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1781127398540,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:client_log","_t":1781127398540,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1781127398540,"level":"warn","data":["Image: style.resizeMode is deprecated. Please use props.resizeMode."]}
+{"_e":"metro:bundling:failed","_t":1781127591231,"id":null,"message":"Error: /workspaces/codespaces-blank/App.js: Missing semicolon. (3:12)\n\n  1 |\n  2 |       descricao: 'A história épica do fora da lei Arthur Morgan no fim da era do Velho Oeste.', \n> 3 |       imagem: 'https://upload.wikimedia.org/wikipedia/pt/e/e7/Red_Dead_Redemption_2.png', \n    |             ^\n  4 |       data: '26/10/2018' \n  5 |     },\n  6 |     { ","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1781127593984,"id":null,"message":"Error: /workspaces/codespaces-blank/App.js: Unterminated string constant. (1:27)\n\n> 1 | a/pt/e/e8/Rocket_League.jpg', \n    |                            ^\n  2 |       data: '07/07/2015' \n  3 |     },\n  4 |     { ","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1781127596660,"id":null,"message":"Error: /workspaces/codespaces-blank/App.js: Unexpected token (2:2)\n\n  1 |\n> 2 |   );\n    |   ^\n  3 | }\n  4 |\n  5 | const styles = StyleSheet.create({","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:started","_t":1781127600374,"id":"9","platform":"web","environment":null,"entry":"node_modules/expo/AppEntry.js"}
+{"_e":"metro:bundling:progress","_t":1781127600374,"id":"9","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1781127600392,"id":"9","total":1,"ms":18.232591}
+{"_e":"metro:bundling:started","_t":1781127602046,"id":"b","platform":"web","environment":null,"entry":"node_modules/expo/AppEntry.js"}
+{"_e":"metro:bundling:progress","_t":1781127602047,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781127602086,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781127602210,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781127602356,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781127602466,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781127602572,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781127602672,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781127602790,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781127602890,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:client_log","_t":1781127602908,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:bundling:progress","_t":1781127602908,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:client_log","_t":1781127602908,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:bundling:progress","_t":1781127602908,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:client_log","_t":1781127602908,"level":"warn","data":["An error occurred in the <withDevTools(Anonymous)> component.\n\nConsider adding an error boundary to your tree to customize error handling behavior.\nVisit https://react.dev/link/error-boundaries to learn more about error boundaries.\n"]}
+{"_e":"metro:bundling:progress","_t":1781127602909,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781127603028,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781127603140,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781127603247,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781127603348,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781127603462,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781127603584,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781127603689,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781127603789,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781127603907,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781127604014,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781127604115,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1781127604209,"id":"b","total":1,"ms":2162.683806}
+{"_e":"metro:bundling:started","_t":1781127604923,"id":"c","platform":"web","environment":null,"entry":"node_modules/expo/AppEntry.js"}
+{"_e":"metro:bundling:progress","_t":1781127604923,"id":"c","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1781127604940,"id":"c","total":1,"ms":17.20337}
+{"_e":"metro:client_log","_t":1781127606882,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1781127606883,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:client_log","_t":1781127606883,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1781127606883,"level":"warn","data":["props.pointerEvents is deprecated. Use style.pointerEvents"]}
+{"_e":"metro:client_log","_t":1781127606883,"level":"warn","data":["Image: style.resizeMode is deprecated. Please use props.resizeMode."]}
+{"_e":"metro:bundling:started","_t":1781127621023,"id":"f","platform":"web","environment":null,"entry":"node_modules/expo/AppEntry.js"}
+{"_e":"metro:bundling:progress","_t":1781127621023,"id":"f","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1781127621045,"id":"f","total":1,"ms":21.939617}
+{"_e":"metro:client_log","_t":1781127622745,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1781127622745,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:client_log","_t":1781127622745,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1781127622745,"level":"warn","data":["props.pointerEvents is deprecated. Use style.pointerEvents"]}
+{"_e":"metro:client_log","_t":1781127622745,"level":"warn","data":["Image: style.resizeMode is deprecated. Please use props.resizeMode."]}
+{"_e":"metro:bundling:started","_t":1781127657061,"id":"h","platform":"web","environment":null,"entry":"node_modules/expo/AppEntry.js"}
+{"_e":"metro:bundling:progress","_t":1781127657061,"id":"h","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781127657062,"id":"h","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1781127657085,"id":"h","total":1,"ms":24.114505}
+{"_e":"metro:client_log","_t":1781127674076,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1781127674077,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:client_log","_t":1781127674077,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1781127674077,"level":"warn","data":["Image: style.resizeMode is deprecated. Please use props.resizeMode."]}
+{"_e":"metro:client_log","_t":1781128026788,"level":"warn","data":["An error occurred in the <Jogo> component.\n\nConsider adding an error boundary to your tree to customize error handling behavior.\nVisit https://react.dev/link/error-boundaries to learn more about error boundaries.\n"]}
+{"_e":"metro:client_log","_t":1781128033775,"level":"warn","data":["An error occurred in the <Jogo> component.\n\nConsider adding an error boundary to your tree to customize error handling behavior.\nVisit https://react.dev/link/error-boundaries to learn more about error boundaries.\n"]}
+{"_e":"metro:client_log","_t":1781128038770,"level":"warn","data":["An error occurred in the <Jogo> component.\n\nConsider adding an error boundary to your tree to customize error handling behavior.\nVisit https://react.dev/link/error-boundaries to learn more about error boundaries.\n"]}
+{"_e":"metro:bundling:started","_t":1781128061461,"id":"j","platform":"web","environment":null,"entry":"node_modules/expo/AppEntry.js"}
+{"_e":"metro:bundling:progress","_t":1781128061461,"id":"j","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1781128061500,"id":"j","total":1,"ms":39.493079}
+{"_e":"metro:client_log","_t":1781128064340,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1781128064340,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1781128064340,"level":"warn","data":["props.pointerEvents is deprecated. Use style.pointerEvents"]}
+{"_e":"metro:client_log","_t":1781128064340,"level":"warn","data":["Image: style.resizeMode is deprecated. Please use props.resizeMode."]}
+{"_e":"root:init","_t":1781128427441,"format":"v0-jsonl","version":"56.1.14"}
+{"_e":"env:mode","_t":1781128427442,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1781128427445,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1781128428154,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../../../app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1781128428713,"serverRoot":"../../..","projectRoot":"../../..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:server_log","_t":1781128429151,"level":"error","data":["An unknown error occurred while installing React Native DevTools. Details:\n\n/workspaces/codespaces-blank/node_modules/@react-native/debugger-shell/bin/react-native-devtools: error while loading shared libraries: libatk-1.0.so.0: cannot open shared object file: No such file or directory\n"]}
+{"_e":"metro:instantiate","_t":1781128433192,"atlas":false,"workers":1,"host":"::","port":8081}
